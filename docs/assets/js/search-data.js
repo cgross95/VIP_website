@@ -54,6 +54,11 @@ ninja.data = [{
           description: "Design &amp; User Experience Lab   Led by Jeff Siarto",
           section: "Projects",handler: () => {
               window.location.href = "/VIP_website/dux/";
+            },},{id: "projects-msu-future-instruments-lab",
+          title: 'MSU Future Instruments Lab',
+          description: "Building interactive and intelligent digital music instruments with embedded computers and sensors   Led by Tony Marasco",
+          section: "Projects",handler: () => {
+              window.location.href = "/VIP_website/FIL/";
             },},{id: "projects-icer",
           title: 'ICER',
           description: "Institute for Cyber-Enabled Research   Led by Craig Grosch",
