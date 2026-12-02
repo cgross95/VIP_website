@@ -14,16 +14,17 @@ advisors:
     bio: "Anthony T. Marasco is a composer, sound artist, and instrument designer who takes influence from the aesthetics of today’s Digimodernist culture. His music and installations showcase emerging technologies to highlight their creative flexibility, combining interactive sensor systems and cyber-hacked circuit-bent hardware with modular synthesizers and tabletop sound computers. An avid builder and programmer, he creates electronic and augmented instruments as well as reactive and generative audiovisual software. <br> <br> Anthony’s research centers on developing collaborative and networked performance tools for electroacoustic music performance. He is a co-developer of Collab-Hub, a framework that lets remote, physically distanced performers share control of virtual and tangible instruments across the internet. His Bendit_I/O framework extends techniques native to the practices of telematic and network art to hacked hardware, incorporating old devices into new realities. <br> <br> Marasco’s research has been featured at the top conferences in the music technology field such as the International Conference on New Interfaces for Musical Expression, the Ars Electronica Festival, the International Computer Music Conference (ICMC), the Web Audio Conference, and the Association for Technology in Music Instruction Conference. His work has been supported by grants from the American Composers Forum Philadelphia and the University of Texas Rio Grande Valley (UTRGV) Office of Faculty Success & Diversity. His accolades include an Emerging Scholar award from the UTRGV College of Fine Arts, an Alumni award for Creative Achievement from Lebanon Valley College, and the 2024 ICMC Best Paper award for his paper MoNoDeC: the Mobile Node Controller for audience-involved sound diffusion written in collaboration with Nick Hwang."
 ---
 
-The MSU Future Instruments Lab is forming a VIP team focused on the development of tools, frameworks, and learning materials/documentation to aid in the rapid prototyping of hardware digital music instruments. The mission of the Future Instruments Lab is to lower barriers of entry for curious musicians who wish to make their own electronic instruments that stand in for or work in tandem with laptop computers. By providing crucial resources for building electronic instruments (such as embedded computers/microcontrollers, sensors, tools, and digital fabrication machinery), the lab welcomes people from all backgrounds who wish to make their own musical tools to match their needs and preferred method of performing.
+The MSU Future Instruments Lab is forming a VIP team focused on the development of tools, frameworks, and learning materials/documentation to aid in the rapid prototyping of hardware digital music instruments (see a collection of audiovisual examples of digital music instruments by clicking [here](https://app.milanote.com/1W4Itr1ieQ4E3A?p=KNZWfVkIyks)). . The mission of the Future Instruments Lab is to lower barriers of entry for curious musicians who wish to make their own electronic instruments that stand in for or work in tandem with laptop computers. By providing crucial resources for building electronic instruments (such as embedded computers/microcontrollers, sensors, tools, and digital fabrication machinery), the lab welcomes people from all backgrounds who wish to make their own musical tools to match their needs and preferred method of performing.
 
 
 ## Issues Involved or Addressed
-We help research labs across the university "Make research go faster" by developing high performance software tools that address common problems such as:
-- Bottlenecks in early-stage scientific exploration
-- Lack of adaptable tools for diverse research workflows
-- Challenges in evaluating and refining computational models
-- Need for scalable and intelligent automation in research
+The Future Instruments Lab aims to make it easier for people from all backgrounds and skill levels make music with interactive computer-based instruments. Through hardware and software development, we hope that the new, intelligent, and engaging instruments we design make it possible to remove or lower barriers to entry often presented by traditional acoustic instruments.
 
+Common problems that occur in the digital luthier process that the Future Instrument Lab wants to address include:
+
+- Providing a space and collection of modular components for early-stage designers to rapidly prototype new instruments
+- Highlighting similarities between the myriad programming platforms and development toolchains available for embedded computer and digital signal processing development
+- Creating curriculum, guide sheets, and learning resources to help makers around the world
 
 ## Methods and Technologies
 
@@ -48,8 +49,6 @@ Technologies used include:
 
 ## Areas of Interest
 
-- Computer Science
-- Data Science
 - Music Performance and Composition
 - Computer Science
 - Digital Fabrication
